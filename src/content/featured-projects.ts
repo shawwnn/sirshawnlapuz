@@ -7,11 +7,17 @@ export const featuredProjects = [
     title: "Scrabble AI Assistant",
     subtitle: "React Interaction and State-Management Deep Dive",
     status: "Live MVP",
-    coverImage: { src: "/images/projects/scrabble-analyzer-hero.png", alt: "Scrabble AI Assistant interface preview" },
+    coverImage: { src: "/images/projects/scrabble/2026-12-05/scrabble-analyzer-banner.png", alt: "Scrabble AI Assistant desktop and mobile interface collage" },
     description:
       "Scrabble AI Assistant is a React-heavy interactive analyzer for physical Scrabble games. It manages board, rack, tile, fixture, and analysis state while supporting manual placement, drag-and-drop, keyboard shortcuts, JSON loading, Quick Place, undo, wildcard handling, and board validation. Its Express and serverless API layer connects the interactive frontend to dictionary-aware move generation, score ranking, suggestion filtering, and gameplay review workflows.",
     technologies: ["React 18", "TypeScript", "Vite", "React Router", "Tailwind CSS", "Radix UI", "Lucide React", "TanStack React Query", "React Hook Form", "Framer Motion", "Express 5", "Supabase", "Zod", "CORS", "dotenv", "Netlify Functions", "Vercel Functions", "serverless-http", "Vitest", "Prettier", "pnpm", "SWC", "Netlify", "Vercel"],
     engineeringHighlights: ["Complex React state management", "Interactive board and rack management", "Manual tile placement", "Drag-and-drop interactions", "Keyboard-driven workflows", "JSON fixture loading", "Quick Place functionality", "Undo functionality", "Wildcard handling", "Board validation", "Dictionary-aware move generation", "Score-based ranking", "Suggestion filtering", "Serverless API integration", "Gameplay review workflows"],
+    screenshots: [
+      { src: "/images/projects/scrabble/2026-12-05/scrabble-ranked-results-desktop.jpg", alt: "Scrabble ranked-results desktop interface", caption: "Ranked-results view for comparing candidate words and scores." },
+      { src: "/images/projects/scrabble/2026-12-05/scrabble-fixtures-review.png", alt: "Scrabble fixture review with recorded suggestion and letter palette", caption: "Fixture review with a recorded suggestion, board state, and letter palette." },
+      { src: "/images/projects/scrabble/2026-12-05/scrabble-mobile-rack-and-board.jpg", alt: "Scrabble mobile layout showing rack input and board", caption: "Mobile layout for entering rack letters and reviewing the board.", orientation: "portrait" },
+      { src: "/images/projects/scrabble/2026-12-05/scrabble-mobile-ranked-results.jpg", alt: "Scrabble mobile layout showing ranked results", caption: "Mobile ranked-results view with expandable placement details.", orientation: "portrait" },
+    ],
     liveDemoUrl: "https://scrabble-ai-assistant.vercel.app/analyzer",
     repositoryUrl: "https://github.com/shawwnn/scrabble-ai-assistant",
   },

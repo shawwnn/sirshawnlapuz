@@ -50,5 +50,11 @@
 - Updated skill colors to reflect the owner's stated frequent, moderate, and occasional usage, with an explicit legend.
 - Added detail pages for the three approved featured projects and connected them from the landing page.
 - Reworked the Projects section into an explorer-style responsive card gallery using the owner's supplied project images.
+- Added the dated `2026-12-05` Scrabble UI screenshots to the Scrabble project cover and detail-page gallery without replacing the previous asset.
+- Added two renamed mobile Scrabble screenshots to the same dated gallery directory.
+- Kept the Scrabble hero banner separate from the detail gallery, which now contains four distinct supporting screenshots.
+- Rendered the two mobile screenshots as narrower portrait previews so they are not stretched into desktop-sized landscape cards.
+- Replaced the previous Scrabble hero with a new four-screenshot composite banner and archived the old hero under the dated archive directory.
+- Refined the Scrabble banner to match the approved product-showcase direction, including desktop panels and iPhone-style mobile views; archived the first composite pass.
 - Reworked the Projects section into an explorer-style responsive gallery with CSS previews and compact project metadata.
 

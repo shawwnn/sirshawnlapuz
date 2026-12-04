@@ -96,4 +96,9 @@ Status: Pending owner review.
 - The hero now uses the approved personal headline and supporting message.
 - The hero background uses a subtle radial/linear gradient that adapts to the active theme.
 - Light-theme `sky` and `sky-strong` values are explicitly overridden so emphasized text and related controls are more legible than the previous pale blue.
+- The Scrabble detail gallery includes the dated desktop and mobile screenshots under `public/images/projects/scrabble/2026-12-05/`.
+- The Scrabble detail page renders one hero banner plus four distinct supporting images; the hero is not duplicated in the gallery.
+- Mobile gallery items use portrait sizing and natural aspect ratio; desktop items retain wide landscape cards.
+- The Scrabble card and detail-page hero reference `public/images/projects/scrabble/2026-12-05/scrabble-analyzer-banner.png`; the previous hero remains recoverable at `public/images/projects/scrabble/archive/2026-12-05/scrabble-analyzer-hero-previous.png`.
+- The final banner follows the approved showcase style and includes four supplied UI views: two desktop panels and two iPhone-style mobile panels. The prior composite pass is archived at `public/images/projects/scrabble/archive/2026-12-05/scrabble-analyzer-banner-first-pass.png`.
 

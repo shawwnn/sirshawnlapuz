@@ -39,6 +39,8 @@ export default function ProjectDetailPage() {
           </div>
         </section>
 
+        {project.screenshots && project.screenshots.length > 0 && <section aria-labelledby="gallery-heading" className="border-b border-line-soft bg-panel"><div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24"><p className="text-sm font-semibold uppercase tracking-[0.16em] text-accent">Interface gallery</p><h2 id="gallery-heading" className="mt-2 text-2xl font-bold tracking-tight sm:text-3xl">Project in use</h2><div className="mt-8 grid items-start gap-6 lg:grid-cols-2">{project.screenshots.map(screenshot => { const isPortrait = screenshot.orientation === "portrait"; return <figure key={screenshot.src} className={`overflow-hidden rounded-card border border-line-soft bg-surface ${isPortrait ? "lg:max-w-[17rem] lg:justify-self-center" : ""}`}><div className={isPortrait ? "bg-night/5 p-2" : ""}><img src={screenshot.src} alt={screenshot.alt} className={isPortrait ? "h-auto w-full" : "aspect-[16/9] w-full object-cover object-top"} /></div>{screenshot.caption && <figcaption className="px-5 py-4 text-sm leading-6 text-muted">{screenshot.caption}</figcaption>}</figure>; })}</div></div></section>}
+
         <div className="mx-auto grid max-w-7xl gap-6 px-5 py-16 sm:px-8 lg:grid-cols-[1.2fr_0.8fr] lg:py-24">
           <section aria-labelledby="highlights-heading">
             <p className="text-sm font-semibold uppercase tracking-[0.16em] text-accent">Implementation</p>

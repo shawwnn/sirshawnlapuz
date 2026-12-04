@@ -128,10 +128,11 @@ As a client or recruiter, I want the skill colors to communicate usage frequency
 As a recruiter or client, I want to inspect each featured project beyond the landing-page summary, so that I can understand the implementation focus, technology stack, and available demo or repository.
 
 - Scope: Detail routes for the three approved featured projects, project-level engineering highlights, technology lists, live demo links, repository links, and safe not-found handling.
-- Constraints: Use only the approved project content. Do not invent metrics, screenshots, case-study claims, or unavailable project details.
+- Constraints: Use only the approved project content. Owner-supplied screenshots may be shown on the relevant detail page with accurate captions; do not invent metrics, case-study claims, or unavailable project details.
 - Acceptance criteria:
   - Each featured project links to `/projects/:slug` from the landing page.
   - Each detail page displays its approved description, status, technologies, and engineering highlights.
+  - Supplied project screenshots appear only on the matching detail page and retain their dated asset directory.
   - External demo and repository links open safely in a new tab.
   - Unknown project slugs show a useful not-found page.
   - `pnpm typecheck` and `pnpm build` pass.
