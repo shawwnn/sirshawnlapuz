@@ -46,6 +46,17 @@ export interface SocialLink {
   url: string;
 }
 
+export interface Certificate {
+  id: string;
+  title: string;
+  issuer?: string;
+  period?: string;
+  detail?: string;
+  pdfUrl: string;
+  pageCount?: number;
+  kind?: "certificate" | "collection";
+}
+
 export interface ProfileContent {
   displayName: string;
   formalName: string;

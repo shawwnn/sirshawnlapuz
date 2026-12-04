@@ -103,3 +103,23 @@ Status: Pending owner review.
 - The final banner follows the approved showcase style and includes four supplied UI views: two desktop panels and two iPhone-style mobile panels. The prior composite pass is archived at `public/images/projects/scrabble/archive/2026-12-05/scrabble-analyzer-banner-first-pass.png`.
 - `vercel.json` rewrites `/projects/*` and `/case-studies/*` to `index.html` so React Router detail routes can load directly in production.
 
+## 2026-12-05 — US-013 — Certificates and PDF preview modal
+
+- Supplied PDF inspection — passed; all six files were inspected with `pdfinfo`, and representative pages from the standalone files and 33-page collection were rendered with `pdftoppm` for visual review.
+- Asset placement — passed; all six owner-supplied PDFs are copied to `public/certificates/` with stable URL paths.
+- Content integrity — passed; the standalone card labels use confirmed certificate titles and issuers where visible; the 33-page document remains a single archive card.
+- Browser review — passed; the section is present in the navigation, six cards render, the first card opens a dialog with the expected title, embedded PDF source, close control, and new-tab link, and the background is dimmed.
+- Accessibility review — passed; the preview uses `role="dialog"`, `aria-modal`, a labelled title, focused close control, Escape handling, and backdrop close behavior.
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed.
+- Commit, push, and deployment — not performed; deployment remains paused pending owner approval.
+
+## 2026-12-05 — US-014 — Reference-led footer refinement
+
+- Footer source review — passed; the three-part structure matches the supplied reference without copying unrelated page content.
+- Responsive implementation — passed by source inspection; the footer uses a single-column narrow layout and three aligned columns at the `sm` breakpoint.
+- `pnpm typecheck` — pending after the footer edit.
+- `pnpm build` — pending after the footer edit.
+- Commit and push — pending owner-requested checkpoint.
+- Vercel deployment — pending after the remote push.
+

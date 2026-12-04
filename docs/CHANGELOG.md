@@ -58,4 +58,8 @@
 - Refined the Scrabble banner to match the approved product-showcase direction, including desktop panels and iPhone-style mobile views; archived the first composite pass.
 - Added Vercel SPA rewrites for project and case-study detail routes.
 - Reworked the Projects section into an explorer-style responsive gallery with CSS previews and compact project metadata.
+- Added the owner-supplied certificate PDFs under `public/certificates/`.
+- Added the Certifications & training section with responsive cards and an accessible dimmed PDF preview modal.
+- Kept the 33-page April 2026 PDF as one archive card to avoid duplicating or inventing individual credentials.
+- Refined the footer into a three-part responsive layout with the formal name, build note, and back-to-top action.
 

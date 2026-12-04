@@ -152,6 +152,32 @@ As a recruiter or client, I want the featured projects to be easy to scan as a v
   - `pnpm typecheck` and `pnpm build` pass.
 - Status: In progress
 
+## [US-013] Present owner-supplied certificates with PDF previews
+
+As a recruiter or client, I want to scan Shawn’s certificates and open the supplied PDFs in context, so that I can review supporting credentials without leaving the portfolio.
+
+- Scope: Certificates and training section, project-style certificate cards, `public/certificates/` assets, dimmed preview modal, keyboard close behavior, and new-tab fallback.
+- Content rule: Use the owner-supplied PDF files only. The April 2026 33-page file is shown as one archive card rather than being split into unsupported individual credentials.
+- Acceptance criteria:
+  - The section is reachable from the primary navigation and uses responsive cards compatible with both themes.
+  - Each supplied PDF is stored under `public/certificates/` and is reachable by its card.
+  - Selecting a card opens a modal with an embedded PDF preview, a readable title, a close control, Escape/backdrop close behavior, and an open-in-new-tab fallback.
+  - Certificate labels use only information confirmed from the supplied files; unknown issuer information is omitted.
+  - `pnpm typecheck` and `pnpm build` pass.
+- Status: In progress
+
+## [US-014] Close the portfolio with a compact footer
+
+As a visitor, I want the footer to identify Shawn, communicate the portfolio’s intentional build, and return me to the top, so that the page ends with useful orientation rather than a generic copyright line.
+
+- Scope: Responsive three-part footer with formal name, build note, accent marker, and back-to-top link.
+- Reference rule: Use the supplied footer screenshot for hierarchy and spacing direction only.
+- Acceptance criteria:
+  - The footer remains readable in both themes and collapses cleanly on narrow screens.
+  - The formal name is shown at the left, the build note is centered on wider screens, and the back-to-top action is aligned right on wider screens.
+  - `pnpm typecheck` and `pnpm build` pass.
+- Status: In progress
+
 ## [US-002] React + Vite project foundation
 
 As the portfolio owner, I want a minimal React + Vite application foundation with the approved hybrid route structure, so that later phases can add the design system and content without changing the application boundary.

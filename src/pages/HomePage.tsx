@@ -8,7 +8,10 @@ import { DownloadIcon } from "../components/ui/DownloadIcon";
 import { ThemeToggleButton } from "../components/ui/ThemeToggleButton";
 import { BrandIcon, type BrandIconName } from "../components/ui/BrandIcon";
 import { ProjectPreview } from "../components/ui/ProjectPreview";
-import { education, experience, featuredProjects, profile, skillGroups, socialLinks } from "../content";
+import { CertificateCard } from "../components/ui/CertificateCard";
+import { CertificatePreviewModal } from "../components/ui/CertificatePreviewModal";
+import { certificates, education, experience, featuredProjects, profile, skillGroups, socialLinks } from "../content";
+import type { Certificate } from "../content/types";
 import type { Theme } from "../lib/theme";
 
 const navItems = [
@@ -17,6 +20,7 @@ const navItems = [
   { href: "#experience", label: "Experience" },
   { href: "#skills", label: "Skills" },
   { href: "#education", label: "Education" },
+  { href: "#certificates", label: "Certificates" },
   { href: "#contact", label: "Contact" },
 ];
 
@@ -24,6 +28,7 @@ const actionLink = "inline-flex min-h-12 items-center justify-center rounded-con
 const socialIconByLabel: Record<string, BrandIconName> = { GitHub: "github", LinkedIn: "linkedin", JobStreet: "jobstreet", YouTube: "youtube" };
 export default function HomePage() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [selectedCertificate, setSelectedCertificate] = useState<Certificate | null>(null);
   const [theme, setTheme] = useState<Theme>(() => document.documentElement.dataset.theme === "light" ? "light" : "dark");
 
   useEffect(() => {
@@ -79,9 +84,12 @@ export default function HomePage() {
 
         <section id="education" aria-labelledby="education-heading" className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24"><SectionHeading eyebrow="Education" title="Academic background" /><div className="mt-8 grid gap-4">{education.map(entry => <Card key={entry.id} className="p-5"><div className="flex flex-wrap items-baseline justify-between gap-2"><h3 className="text-lg font-semibold">{entry.qualification}</h3><p className="text-sm font-medium text-subtle">{entry.period}</p></div><p className="mt-2 text-muted">{entry.institution}</p></Card>)}</div></section>
 
+        <section id="certificates" aria-labelledby="certificates-heading" className="border-y border-line-soft bg-panel"><div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24"><div className="flex flex-wrap items-end justify-between gap-5"><div><p className="text-sm font-semibold uppercase tracking-[0.16em] text-accent">Continuous learning</p><h2 id="certificates-heading" className="mt-2 text-4xl font-semibold tracking-tight sm:text-5xl">Certifications &amp; training</h2></div><p className="text-sm font-semibold uppercase tracking-[0.16em] text-subtle">{certificates.length} viewable PDFs</p></div><p className="mt-5 max-w-2xl text-base leading-7 text-muted">Owner-supplied certificates and training records. Select a card to review its PDF without leaving the portfolio.</p><div className="mt-10 grid gap-5 lg:grid-cols-3">{certificates.map(certificate => <CertificateCard key={certificate.id} certificate={certificate} onOpen={setSelectedCertificate} />)}</div></div></section>
+
         <section id="contact" aria-labelledby="contact-heading" className="border-t border-line-soft bg-panel"><div className="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-24"><SectionHeading eyebrow="Contact" title="Hello, let’s grab some coffee and talk!" description="For professional opportunities, software projects, and practical workflow automation discussions." /><div className="mt-8 grid gap-4 sm:grid-cols-2"><Card className="p-5"><p className="text-sm font-semibold uppercase tracking-[0.16em] text-subtle">Email</p><a href={`mailto:${profile.email}`} className="mt-2 inline-block text-lg font-semibold text-accent-strong underline-offset-4 hover:underline">{profile.email}</a><p className="mt-3 text-muted">{profile.location}</p></Card><Card className="p-5"><p className="text-sm font-semibold uppercase tracking-[0.16em] text-subtle">Professional links</p><ul className="mt-4 flex flex-wrap gap-3">{socialLinks.map(link => <li key={link.label}><a href={link.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-10 items-center gap-2 rounded-control border border-line-soft bg-surface px-3 text-sm font-semibold text-accent-strong transition-colors hover:border-accent-soft hover:bg-accent-soft focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent"><BrandIcon name={socialIconByLabel[link.label]} aria-hidden="true" className="h-5 w-5" /><span>{link.label}</span></a></li>)}</ul></Card></div></div></section>
       </main>
-      <footer className="border-t border-line-soft px-5 py-6 text-center text-sm text-subtle sm:px-8">© {new Date().getFullYear()} {profile.displayName}</footer>
+      {selectedCertificate && <CertificatePreviewModal certificate={selectedCertificate} onClose={() => setSelectedCertificate(null)} />}
+      <footer className="border-t border-line-soft px-5 py-10 text-xs font-semibold uppercase tracking-[0.12em] text-subtle sm:px-8"><div className="mx-auto grid max-w-7xl gap-5 sm:grid-cols-3 sm:items-center"><p>© {new Date().getFullYear()} {profile.formalName}</p><p className="sm:text-center">Designed &amp; built with intention <span aria-hidden="true" className="ml-2 text-accent">●</span></p><a href="#top" aria-label="Back to top" className="transition-colors hover:text-ink sm:text-right">Back to top ↑</a></div></footer>
     </div>
   );
 }
