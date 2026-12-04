@@ -101,4 +101,5 @@ Status: Pending owner review.
 - Mobile gallery items use portrait sizing and natural aspect ratio; desktop items retain wide landscape cards.
 - The Scrabble card and detail-page hero reference `public/images/projects/scrabble/2026-12-05/scrabble-analyzer-banner.png`; the previous hero remains recoverable at `public/images/projects/scrabble/archive/2026-12-05/scrabble-analyzer-hero-previous.png`.
 - The final banner follows the approved showcase style and includes four supplied UI views: two desktop panels and two iPhone-style mobile panels. The prior composite pass is archived at `public/images/projects/scrabble/archive/2026-12-05/scrabble-analyzer-banner-first-pass.png`.
+- `vercel.json` rewrites `/projects/*` and `/case-studies/*` to `index.html` so React Router detail routes can load directly in production.
 

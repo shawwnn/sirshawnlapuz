@@ -56,5 +56,6 @@
 - Rendered the two mobile screenshots as narrower portrait previews so they are not stretched into desktop-sized landscape cards.
 - Replaced the previous Scrabble hero with a new four-screenshot composite banner and archived the old hero under the dated archive directory.
 - Refined the Scrabble banner to match the approved product-showcase direction, including desktop panels and iPhone-style mobile views; archived the first composite pass.
+- Added Vercel SPA rewrites for project and case-study detail routes.
 - Reworked the Projects section into an explorer-style responsive gallery with CSS previews and compact project metadata.
 
