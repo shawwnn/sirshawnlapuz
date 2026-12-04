@@ -118,8 +118,11 @@ Status: Pending owner review.
 
 - Footer source review — passed; the three-part structure matches the supplied reference without copying unrelated page content.
 - Responsive implementation — passed by source inspection; the footer uses a single-column narrow layout and three aligned columns at the `sm` breakpoint.
-- `pnpm typecheck` — pending after the footer edit.
-- `pnpm build` — pending after the footer edit.
-- Commit and push — pending owner-requested checkpoint.
-- Vercel deployment — pending after the remote push.
+- `pnpm typecheck` — passed after the footer edit.
+- `pnpm build` — passed after the footer edit.
+- Browser review — passed in light and dark themes; the footer shows the formal name, centered build note, accent marker, and back-to-top action.
+- Commit — passed; `3fdedd2 feat: add certificates and refine footer`.
+- Push — passed; `main` pushed to `https://github.com/shawwnn/sirshawnlapuz.git`.
+- Vercel production deployment — passed; deployed at [sirshawnlapuz.vercel.app](https://sirshawnlapuz.vercel.app).
+- Live response checks — passed; homepage `200`, `/projects/scrabble-ai-assistant` `200`, and the CS50 PDF `200` with `application/pdf`.
 
