@@ -1,0 +1,99 @@
+# Verification record
+
+## 2026-12-05 — US-001 — Phase 0 discovery and project initialization
+
+- `git init -b main` — passed after elevated filesystem approval.
+- Workspace inspection — passed; workspace contained `reference/` and no application scaffold.
+- UI motif inspection — passed; `reference/ui-motif/goal.svg` reviewed as visual direction.
+- UI reference archive inspection — passed; archive contents, package manifest, content module, app shell, page, styles, and project records reviewed in an isolated temporary directory.
+- Boilerplate review — passed; canonical repository and methodology reviewed.
+- Application implementation — not started by design.
+- Dependency installation — not run by design.
+- Commit, push, and deployment — not performed.
+
+Remaining risks and approvals:
+
+- The remote Git repository has not been created or configured.
+- Final Tailwind version and Markdown tooling remain unresolved.
+- Unavailable content and asset display behavior requires owner input before implementation.
+- Visual and accessibility validation will begin after the application foundation exists.
+
+Status: Pending owner approval of Phase 0.
+
+## 2026-12-05 — US-002 and US-003 — Phase 1 foundation and project data
+
+- `pnpm install` — passed with elevated network approval; 49 packages installed.
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed; Vite generated the production bundle.
+- Route boundary inspection — passed; `/`, `/projects/:slug`, `/case-studies/:slug`, and catch-all routes are defined.
+- Local Vite smoke test — passed; `/`, `/projects/scrabble-ai-assistant`, `/case-studies/example`, and `/missing` each returned HTTP 200 through the development server.
+- Content inspection — passed; the three featured-project records are centralized and ordered Scrabble AI Assistant, SongKeyFinder, Silence Cutter.
+- Content integrity — passed by source review; supplied statuses, descriptions, technology lists, engineering highlights, live-demo URLs, and repository URLs were preserved. Unsupported screenshots, limitations, and claims remain absent.
+- Browser/manual visual checks — not run; no production UI has been implemented yet.
+- Commit, push, and deployment — not performed.
+
+Remaining risks and approvals:
+
+- The remote Git repository has not been created or configured.
+- Project detail rendering, case-study rendering, design tokens, accessibility behavior, and responsive UI are deferred to later phases.
+- Exact content to display for unavailable sections still requires owner input.
+
+Status: Pending Phase 1 review.
+
+## 2026-12-05 — US-004 — Phase 2 design-system foundation
+
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed; Tailwind tokens and primitives compiled into the production bundle.
+- Design-token inspection — passed; motif-derived navy, slate, white, off-white, border, and blue-accent values are centralized in `src/styles.css`.
+- Accessibility foundation inspection — passed; global keyboard focus styles, touch-sized button minimums, disabled states, and reduced-motion rules are present.
+- Content integrity — passed; no unavailable portfolio section was populated.
+- Browser/manual visual checks — not run; the visible portfolio UI remains intentionally unimplemented.
+- Commit, push, and deployment — not performed.
+
+Status: Pending Phase 2 review.
+
+## 2026-12-05 — US-005 — Approved profile and professional background
+
+- Content inspection — passed; display name, formal name, merged biography, education, experience, skills, résumé, location, email, and social links are centralized in `src/content/portfolio.ts`.
+- Photo asset inspection — passed; `public/images/lapuz-formal-industrial.png` is a 1229×1280 PNG copied from the user-supplied portrait source.
+- Employment detail inspection — passed; Straive includes Linux and Perl, and Unistar includes JavaScript, PHP, Ext JS, and Firebird SQL.
+- Phone-number scan — passed; the supplied telephone number is absent from `src/` and `public/`.
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed.
+- Commit, push, and deployment — not performed.
+
+Status: Pending Phase 3 review.
+
+## 2026-12-05 — US-006 — Vital first-load landing page
+
+- Browser visual review — passed at desktop and narrow viewport sizes.
+- First-load hierarchy — passed; display name, role, positioning statement, project action, contact action, location, primary technology signal, links, and portrait are visible before the supporting sections.
+- Responsive order — passed; narrow viewports show the identity and actions before the portrait.
+- Navigation — passed; responsive menu and résumé link are present, with project, experience, skills, education, and contact anchors.
+- Reference fidelity — passed; the supplied screenshot informed composition and mood only; its UI and wording were not copied.
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed.
+- Commit, push, and deployment — not performed.
+
+Status: Pending owner review.
+
+## 2026-12-05 — US-007 and US-008 — SVG links, themes, and résumé controls
+
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed.
+- Document title check — passed; browser title is `Shawn Lapuz Developer Portfolio`.
+- SVG link accessibility review — passed; GitHub, LinkedIn, YouTube, and Email links expose accessible labels and focusable circular controls.
+- Light-theme browser review — passed; light surfaces, dark brand mark, light-blue project button, dark résumé button, and moon toggle render with readable contrast.
+- Dark-theme browser review — passed; dark surfaces, light-blue project button, outlined contact button, light résumé button, and sun toggle render correctly.
+- Theme persistence review — passed; selected theme survives reload through local storage.
+- Résumé control review — passed; navbar and hero controls use a download icon and `View résumé` label.
+- Phone-number scan — passed; phone number remains absent from `src/` and `public/`.
+- Commit, push, and deployment — not performed.
+
+Status: Pending owner review.
+## Hero refinement
+
+- The hero now uses the approved personal headline and supporting message.
+- The hero background uses a subtle radial/linear gradient that adapts to the active theme.
+- Light-theme `sky` and `sky-strong` values are explicitly overridden so emphasized text and related controls are more legible than the previous pale blue.
+
