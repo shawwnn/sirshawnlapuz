@@ -63,3 +63,8 @@
 - Kept the 33-page April 2026 PDF as one archive card to avoid duplicating or inventing individual credentials.
 - Refined the footer into a three-part responsive layout with the formal name, build note, and back-to-top action.
 
+## 2026-12-07 — Scrabble analyzer URL correction
+
+- Updated the Scrabble AI Assistant live-demo URL to `https://scrabble-analyzer.vercel.app/analyzer`.
+- Preserved the existing analyzer path and all other featured-project content.
+

@@ -191,3 +191,15 @@ As the portfolio owner, I want a minimal React + Vite application foundation wit
   - Tailwind CSS is configured without adding unrelated UI dependencies.
   - `pnpm typecheck` and `pnpm build` run successfully.
 - Status: In progress
+
+## [US-015] Correct the Scrabble analyzer live-demo URL
+
+As a visitor, I want the Scrabble AI Assistant live-demo link to use its current public URL, so that the project card and detail page send me to the intended analyzer.
+
+- Scope: The centralized Scrabble AI Assistant `liveDemoUrl` only.
+- Acceptance criteria:
+  - The live-demo URL is `https://scrabble-analyzer.vercel.app/analyzer`.
+  - The `/analyzer` path, project repository URL, project content, and featured-project order remain unchanged.
+  - The legacy live-demo domain is absent from the repository.
+  - `pnpm typecheck` and `pnpm build` pass.
+- Status: Completed

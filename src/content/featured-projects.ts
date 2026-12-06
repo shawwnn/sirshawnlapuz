@@ -18,7 +18,7 @@ export const featuredProjects = [
       { src: "/images/projects/scrabble/2026-12-05/scrabble-mobile-rack-and-board.jpg", alt: "Scrabble mobile layout showing rack input and board", caption: "Mobile layout for entering rack letters and reviewing the board.", orientation: "portrait" },
       { src: "/images/projects/scrabble/2026-12-05/scrabble-mobile-ranked-results.jpg", alt: "Scrabble mobile layout showing ranked results", caption: "Mobile ranked-results view with expandable placement details.", orientation: "portrait" },
     ],
-    liveDemoUrl: "https://scrabble-ai-assistant.vercel.app/analyzer",
+    liveDemoUrl: "https://scrabble-analyzer.vercel.app/analyzer",
     repositoryUrl: "https://github.com/shawwnn/scrabble-ai-assistant",
   },
   {

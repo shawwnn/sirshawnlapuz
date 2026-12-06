@@ -126,3 +126,14 @@ Status: Pending owner review.
 - Vercel production deployment — passed; deployed at [sirshawnlapuz.vercel.app](https://sirshawnlapuz.vercel.app).
 - Live response checks — passed; homepage `200`, `/projects/scrabble-ai-assistant` `200`, and the CS50 PDF `200` with `application/pdf`.
 
+## 2026-12-07 — US-015 — Correct the Scrabble analyzer live-demo URL
+
+- Source inspection — passed; `src/content/featured-projects.ts` now points the Scrabble AI Assistant live demo to `https://scrabble-analyzer.vercel.app/analyzer`.
+- Legacy-domain scan — passed; `rg` found no remaining references to the previous live-demo domain.
+- Project-content integrity inspection — passed; the `/analyzer` path, repository URL, project order, status, title, technologies, and other project records are unchanged.
+- `pnpm typecheck` — passed.
+- `pnpm build` — passed; Vite generated the production bundle.
+- Commit, push, and deployment — not performed.
+
+Status: Ready for owner review.
+
