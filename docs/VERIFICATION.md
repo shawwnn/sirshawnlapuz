@@ -137,3 +137,11 @@ Status: Pending owner review.
 
 Status: Ready for owner review.
 
+## 2026-12-07 — US-015 — Push and production deployment
+
+- Local commit — passed; commit `58fe00d` was created on `main`.
+- Remote push — passed; `main` was pushed to `origin/main`.
+- Production response — passed; `https://sirshawnlapuz.vercel.app/projects/scrabble-ai-assistant` returned HTTP 200 from Vercel.
+- Deployed bundle inspection — passed; the production JavaScript bundle contains `https://scrabble-analyzer.vercel.app/analyzer` and no reference to the legacy live-demo domain.
+- Deployment method — passed; the configured Vercel Git integration deployed the pushed `main` commit. The Vercel CLI was not installed locally.
+
