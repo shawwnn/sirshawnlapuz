@@ -126,6 +126,14 @@ Status: Pending owner review.
 - Vercel production deployment — passed; deployed at [sirshawnlapuz.vercel.app](https://sirshawnlapuz.vercel.app).
 - Live response checks — passed; homepage `200`, `/projects/scrabble-ai-assistant` `200`, and the CS50 PDF `200` with `application/pdf`.
 
+## 2026-12-08 — US-016 — SongKeyFinder live-demo URL
+
+- Content inspection — passed; `src/content/featured-projects.ts` now points SongKeyFinder to `https://song-key-finder-ui.onrender.com`.
+- Legacy URL scan — passed; `song-key-finder-portfolio.onrender.com` is absent from `src/` and `docs/`.
+- `pnpm typecheck` — passed after the URL edit.
+- `pnpm build` — passed after the URL edit.
+- Commit, push, and deployment — not performed; owner requested the URL change only.
+
 ## 2026-12-07 — US-015 — Correct the Scrabble analyzer live-demo URL
 
 - Source inspection — passed; `src/content/featured-projects.ts` now points the Scrabble AI Assistant live demo to `https://scrabble-analyzer.vercel.app/analyzer`.

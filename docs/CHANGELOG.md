@@ -62,6 +62,7 @@
 - Added the Certifications & training section with responsive cards and an accessible dimmed PDF preview modal.
 - Kept the 33-page April 2026 PDF as one archive card to avoid duplicating or inventing individual credentials.
 - Refined the footer into a three-part responsive layout with the formal name, build note, and back-to-top action.
+- Updated the SongKeyFinder live-demo redirect to `https://song-key-finder-ui.onrender.com`.
 
 ## 2026-12-07 — Scrabble analyzer URL correction
 

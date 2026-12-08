@@ -203,3 +203,15 @@ As a visitor, I want the Scrabble AI Assistant live-demo link to use its current
   - The legacy live-demo domain is absent from the repository.
   - `pnpm typecheck` and `pnpm build` pass.
 - Status: Completed
+
+## [US-016] Correct the SongKeyFinder live-demo URL
+
+As a visitor, I want the SongKeyFinder live-demo link to use its current public URL, so that the project card and detail page send me to the intended interface.
+
+- Scope: The centralized SongKeyFinder `liveDemoUrl` only.
+- Acceptance criteria:
+  - The live-demo URL is `https://song-key-finder-ui.onrender.com`.
+  - The project repository URL, project content, and featured-project order remain unchanged.
+  - The legacy SongKeyFinder live-demo domain is absent from the repository.
+  - `pnpm typecheck` and `pnpm build` pass.
+- Status: In progress

@@ -32,7 +32,7 @@ export const featuredProjects = [
       "SongKeyFinder is a React and Express application that submits YouTube URLs to Magic Chords as asynchronous analysis jobs. The interface manages pending, processing, completed, timeout, and failure states through adaptive polling and staged progress messages. It presents estimated key, mode, confidence, and alternative candidates, while Supabase provides Google authentication, Postgres persistence, and Row Level Security for each user’s private saved-song library.",
     technologies: ["React 18", "TypeScript", "Vite", "React Router", "Tailwind CSS 4", "Radix UI", "Lucide React", "TanStack React Query", "React Hook Form", "Express 5", "Zod", "Supabase Auth", "Supabase Postgres", "Row Level Security", "Magic Chords API", "Vitest", "Testing Library", "Prettier", "pnpm", "Render", "PWA service worker"],
     engineeringHighlights: ["Asynchronous job lifecycle management", "Adaptive API polling", "Staged processing feedback", "Timeout and failure handling", "Third-party API integration", "Musical-key estimation", "Google authentication", "PostgreSQL data persistence", "Row Level Security", "Private user-specific song libraries", "Progressive Web App capabilities"],
-    liveDemoUrl: "https://song-key-finder-portfolio.onrender.com/",
+    liveDemoUrl: "https://song-key-finder-ui.onrender.com",
     repositoryUrl: "https://github.com/shawwnn/song-key-finder",
   },
   {
