@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { BrandMark } from "../components/ui/BrandMark";
 import { Badge } from "../components/ui/Badge";
 import { Card } from "../components/ui/Card";
 import { SectionHeading } from "../components/ui/SectionHeading";
@@ -41,7 +42,6 @@ export default function HomePage() {
   }, [theme]);
 
   const resumeButton = theme === "dark" ? "bg-night-text text-night-foreground" : "bg-night-foreground text-white";
-  const brandMark = theme === "dark" ? "bg-night-text text-night-foreground" : "bg-night-foreground text-white";
 
   return (
     <div className="min-h-screen bg-surface text-ink">
@@ -49,7 +49,7 @@ export default function HomePage() {
 
       <header className="sticky top-0 z-20 border-b border-night-line bg-night/95 text-night-text backdrop-blur">
         <nav aria-label="Primary" className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-3 sm:px-8">
-          <a href="#top" className="flex items-center gap-3 font-semibold tracking-tight"><span className={`grid h-9 w-9 place-items-center rounded-full text-xs font-medium ${brandMark}`}>SL</span><span>Shawn Lapuz</span></a>
+          <a href="#top" className="flex items-center gap-3 font-semibold tracking-tight"><BrandMark /><span>Shawn Lapuz</span></a>
           <button type="button" aria-expanded={menuOpen} aria-controls="primary-links" onClick={() => setMenuOpen(open => !open)} className="min-h-10 rounded-control border border-night-line px-3 text-sm font-semibold sm:hidden">Menu</button>
           <ul id="primary-links" className={`${menuOpen ? "flex" : "hidden"} order-3 w-full flex-col gap-1 border-t border-night-line pt-3 sm:order-none sm:flex sm:w-auto sm:flex-row sm:items-center sm:border-0 sm:pt-0`}>{navItems.map(item => <li key={item.href}><a href={item.href} onClick={() => setMenuOpen(false)} className="flex min-h-10 items-center rounded-control px-3 text-sm text-night-muted hover:bg-night-panel hover:text-night-text">{item.label}</a></li>)}</ul>
           <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer" className={`hidden min-h-11 items-center gap-3 rounded-control px-4 text-sm font-semibold hover:bg-sky lg:inline-flex ${resumeButton}`}><DownloadIcon className="h-5 w-5" />View résumé</a>

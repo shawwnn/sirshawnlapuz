@@ -69,3 +69,12 @@
 - Updated the Scrabble AI Assistant live-demo URL to `https://scrabble-analyzer.vercel.app/analyzer`.
 - Preserved the existing analyzer path and all other featured-project content.
 
+## 2026-12-28 — Editorial SL identity
+
+- Added a vector interpretation of the selected monogram, raster icons, and a macOS icon rendering script.
+- Replaced the navigation initials with the decorative brand mark.
+
+## 2026-12-28 — Portfolio PWA
+
+- Added the web manifest, favicon and Apple touch icon, and production-only worker registration.
+- Added content-versioned precaching for the application and local images. PDFs and external sites remain online-only. Updates wait for open portfolio tabs to close.

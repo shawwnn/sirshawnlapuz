@@ -1,3 +1,4 @@
+import { BrandMark } from "../components/ui/BrandMark";
 import { Link, useParams } from "react-router-dom";
 import { Badge } from "../components/ui/Badge";
 import { Card } from "../components/ui/Card";
@@ -14,7 +15,7 @@ export default function ProjectDetailPage() {
     <div className="min-h-screen bg-surface text-ink">
       <header className="border-b border-line-soft bg-surface/95 backdrop-blur">
         <nav aria-label="Project navigation" className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-4 sm:px-8">
-          <Link to="/" className="font-semibold tracking-tight">Shawn Lapuz</Link>
+          <Link to="/" className="flex items-center gap-3 font-semibold tracking-tight"><BrandMark />Shawn Lapuz</Link>
           <Link to="/#projects" className="text-sm font-semibold text-accent-strong hover:underline">Back to projects</Link>
         </nav>
       </header>

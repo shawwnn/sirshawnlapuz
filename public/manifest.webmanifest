@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Shawn Lapuz Developer Portfolio",
+  "short_name": "Shawn Lapuz",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#081117",
+  "theme_color": "#081117",
+  "icons": [
+    { "src": "/brand/sl-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/sl-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/brand/sl-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

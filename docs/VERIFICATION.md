@@ -153,3 +153,15 @@ Status: Ready for owner review.
 - Deployed bundle inspection — passed; the production JavaScript bundle contains `https://scrabble-analyzer.vercel.app/analyzer` and no reference to the legacy live-demo domain.
 - Deployment method — passed; the configured Vercel Git integration deployed the pushed `main` commit. The Vercel CLI was not installed locally.
 
+## 2026-12-28 — US-018 and US-019 — Editorial SL and portfolio PWA
+
+- `swift -module-cache-path /tmp/sl-swift-cache scripts/render-brand-icons.swift` — passed on macOS. Regenerated all PNG sizes and the maskable copy; SHA-1 checksums matched the previous renders.
+- Image review — passed. The vector interpretation and 512px render retain the selected curved SL shape and navy/ice-blue colors. PNG dimensions and fully opaque backgrounds were checked with `file` and Pillow.
+- `pnpm typecheck` and `pnpm build` — passed. The build generated the worker and a content-versioned list of 20 offline files.
+- `pnpm verify:pwa` — passed in isolated headless Chrome using a temporary localhost server and profile. Chromium reported no installability errors.
+- Desktop 1440×900 and mobile 390×844 — layout bounds passed. Screenshots were inspected for the navigation mark, text and layout.
+- Offline navigation — passed for the homepage and all three project details, including project images. An offline PDF fetch failed as expected. Cache inspection excluded PDFs and archived images.
+- Update lifecycle — passed. A simulated revised worker waited while the page was open, then activated after it closed and removed the previous portfolio cache.
+- `git diff --check` — passed before this record was appended.
+- Physical-device installation, Safari behavior and a deployed HTTPS environment were not tested. Browser installation controls vary by platform. The initial offline download includes all non-archived local images.
+- Commit, push and deployment — not performed.

@@ -215,3 +215,17 @@ As a visitor, I want the SongKeyFinder live-demo link to use its current public 
   - The legacy SongKeyFinder live-demo domain is absent from the repository.
   - `pnpm typecheck` and `pnpm build` pass.
 - Status: In progress
+
+## [US-018] Use the selected Editorial SL identity
+
+As the portfolio owner, I want the selected SL monogram in the portfolio navigation and app assets so visitors recognize the site.
+
+- Acceptance criteria: A scalable master and browser, Apple, and PWA icon sizes preserve the selected design. Navigation remains accessible.
+- Status: Completed locally.
+
+## [US-019] Install and revisit the portfolio offline
+
+As a visitor, I want to install the portfolio and revisit its home and project pages offline after a successful online visit.
+
+- Acceptance criteria: The browser can use the manifest and icons. The production worker caches the app and local images, excludes PDFs and external sites, and waits for existing tabs to close before activating updates.
+- Status: Completed locally.
