@@ -165,3 +165,12 @@ Status: Ready for owner review.
 - `git diff --check` — passed before this record was appended.
 - Physical-device installation, Safari behavior and a deployed HTTPS environment were not tested. Browser installation controls vary by platform. The initial offline download includes all non-archived local images.
 - Commit, push and deployment — not performed.
+
+## 2026-12-28 — US-018 and US-019 — Production deployment
+
+- Commit `10c47b6` was pushed to `origin/main` and deployed through the Vercel Git integration.
+- `curl` with system TLS verification — passed. The production worker returned HTTP 200 with `Cache-Control: no-cache`.
+- Production file comparison — passed. The worker and all 20 precached files matched the local production build byte for byte.
+- Homepage and all three project detail routes — passed with HTTP 200 and HTML responses.
+- Python's TLS trust store could not verify the certificate in this environment. The successful checks used curl with system TLS verification.
+- Physical-device installation and Safari behavior remain untested.
