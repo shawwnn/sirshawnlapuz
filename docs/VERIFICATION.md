@@ -181,3 +181,10 @@ Status: Ready for owner review.
 - Visual review — passed for the 512px render against the selected SL artwork.
 - `pnpm typecheck`, `pnpm build` and `pnpm verify:pwa` — passed. The browser test checked the Apple icon link, image dimensions and offline cache entry.
 - Physical iOS Add to Home Screen behavior remains untested. The screenshot showed a generic S, and its exact cause could not be confirmed locally. No deployment was performed for this correction.
+
+## 2026-12-28 — US-020 — Production icon verification
+
+- Commit `e757d09` was pushed to `main` with owner approval.
+- Production checks using curl with system TLS verification — passed. The worker, page, Apple touch icon, SVG, PWA icons and manifest matched the local build byte for byte.
+- Homepage and Scrabble detail page — passed. Both advertised `/apple-touch-icon.png`.
+- Physical iOS Home Screen preview remains unverified. Existing shortcuts may retain their saved icon.
