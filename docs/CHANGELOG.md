@@ -78,3 +78,8 @@
 
 - Added the web manifest, favicon and Apple touch icon, and production-only worker registration.
 - Added content-versioned precaching for the application and local images. PDFs and external sites remain online-only. Updates wait for open portfolio tabs to close.
+
+## 2026-12-28 — Correct the SL icon artwork
+
+- Traced the selected monogram silhouette and regenerated the icon sizes.
+- Added the root Apple touch icon and included it in the offline cache.

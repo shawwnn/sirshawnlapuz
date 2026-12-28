@@ -174,3 +174,10 @@ Status: Ready for owner review.
 - Homepage and all three project detail routes — passed with HTTP 200 and HTML responses.
 - Python's TLS trust store could not verify the certificate in this environment. The successful checks used curl with system TLS verification.
 - Physical-device installation and Safari behavior remain untested.
+
+## 2026-12-28 — US-020 — Apple touch icon correction
+
+- `swift -module-cache-path /tmp/sl-swift-cache scripts/render-brand-icons.swift` — passed. Generated the root 180×180 PNG and brand icons.
+- Visual review — passed for the 512px render against the selected SL artwork.
+- `pnpm typecheck`, `pnpm build` and `pnpm verify:pwa` — passed. The browser test checked the Apple icon link, image dimensions and offline cache entry.
+- Physical iOS Add to Home Screen behavior remains untested. The screenshot showed a generic S, and its exact cause could not be confirmed locally. No deployment was performed for this correction.

@@ -14,7 +14,7 @@ async function filesIn(directory) {
 
 const files = (await filesIn(root)).filter(path => {
   const name = relative(root, path).split(sep).join("/");
-  return name === "index.html" || name === "manifest.webmanifest" ||
+  return name === "index.html" || name === "manifest.webmanifest" || name === "apple-touch-icon.png" ||
     /^(assets|brand)\//.test(name) ||
     (name.startsWith("images/") && !name.includes("/archive/") && /\.(png|jpe?g|webp|svg)$/i.test(name));
 }).sort();

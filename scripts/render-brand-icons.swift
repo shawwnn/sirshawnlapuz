@@ -13,6 +13,9 @@ for size in [16, 32, 180, 192, 512] {
   NSGraphicsContext.restoreGraphicsState()
   let data = rep.representation(using: .png, properties: [:])!
   try data.write(to: URL(fileURLWithPath: "public/brand").appendingPathComponent("sl-\(size).png"))
+  if size == 180 {
+    try data.write(to: URL(fileURLWithPath: "public/apple-touch-icon.png"))
+  }
   if size == 512 {
     try data.write(to: URL(fileURLWithPath: "public/brand/sl-maskable-512.png"))
   }

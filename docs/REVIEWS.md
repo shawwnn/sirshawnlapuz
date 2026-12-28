@@ -18,3 +18,8 @@
 - Update review — the worker uses the normal waiting lifecycle and removes only older caches with the portfolio prefix on activation.
 
 - Browser review — Chromium installability, offline routes and images, PDF exclusion, and the waiting update lifecycle passed. Desktop and mobile screenshots were inspected. Safari and physical devices remain unverified.
+
+## 2026-12-28 — US-020 — Apple touch icon correction
+
+- Compared the regenerated artwork with the selected monogram. The vector retains the upper opening and curved central stroke.
+- Reviewed the root Apple icon link and precache inclusion. Chromium checks passed. The iOS Home Screen preview still needs verification on a device.

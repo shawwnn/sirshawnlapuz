@@ -101,6 +101,8 @@ try {
   await screenshot("mobile");
   await call("Emulation.setDeviceMetricsOverride", { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
   console.log("Desktop and mobile layout bounds passed.");
+  assert.equal(await evaluate("document.querySelector('link[rel=apple-touch-icon]').getAttribute('href')"), "/apple-touch-icon.png");
+  assert.equal(await evaluate("new Promise(resolve => { const img = new Image(); img.onload = () => resolve(img.naturalWidth === 180 && img.naturalHeight === 180); img.onerror = () => resolve(false); img.src = '/apple-touch-icon.png'; })"), true);
   const manifest = await call("Page.getAppManifest");
   assert.equal(JSON.parse(manifest.data).display, "standalone");
   const installability = await call("Page.getInstallabilityErrors");
@@ -108,6 +110,7 @@ try {
   console.log("Manifest and Chromium installability passed.");
   const cached = await evaluate("caches.keys().then(k => caches.open(k.find(x => x.startsWith('shawn-portfolio-')))).then(c => c.keys()).then(r => r.map(x => new URL(x.url).pathname))");
   assert(cached.includes("/index.html"));
+  assert(cached.includes("/apple-touch-icon.png"));
   assert(!cached.some(path => path.endsWith(".pdf") || path.includes("/archive/")));
   await call("Network.emulateNetworkConditions", { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 });
   await call("Page.navigate", { url: origin + "/projects/scrabble-ai-assistant" });

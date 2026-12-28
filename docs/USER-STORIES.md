@@ -229,3 +229,10 @@ As a visitor, I want to install the portfolio and revisit its home and project p
 
 - Acceptance criteria: The browser can use the manifest and icons. The production worker caches the app and local images, excludes PDFs and external sites, and waits for existing tabs to close before activating updates.
 - Status: Completed locally.
+
+## [US-020] Show the selected SL icon on iOS
+
+As an iOS visitor, I want Add to Home Screen to use the selected SL monogram.
+
+- Acceptance criteria: The page advertises a 180px Apple touch icon at the conventional root path, and the icon preserves the selected artwork.
+- Status: Implemented and checked locally. Physical iOS verification remains pending.
